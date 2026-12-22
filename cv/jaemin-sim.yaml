@@ -64,31 +64,32 @@ cv:
     selected_conference_contributions:
       - "**CASP17** · Rome, Dec 2026 · [CASP17-Agent](https://predictioncenter.org/casp17/abstracts_browser.cgi?action=stream_pdf&id=102) (sole author) and [Mosaic-PL](https://predictioncenter.org/casp17/abstracts_browser.cgi?action=stream_pdf&id=104) (first author). Two abstracts on ligand pose prediction using co-folding, structural templates and docking."
       - "**CASP16** · Dec 2024 · [Ligand binding pose prediction via the combination of geometric deep-learning and physics-based scoring models](https://predictioncenter.org/casp16/doc/CASP16_Abstracts.pdf#page=140) (LCDD-team, equal contribution)."
-      - "**134th Korean Chemical Society Meeting** · Oct 2024 · Poster PHYS.P-108 · [A Predictive Framework for Protein-Ligand Binding Pose RMSD Estimation](https://d11dbvc62xodqh.cloudfront.net/kcs/conf/pastConf/134/Proceedings.pdf#page=626)."
-      - "**129th Korean Chemical Society Meeting** · Apr 2022 · Poster PHYS.P-105 · [Binding affinity prediction using graph convolution network](https://d11dbvc62xodqh.cloudfront.net/kcs/conf/pastConf/129/Scientific_Program.pdf#page=109)."
+      - "**134th Korean Chemical Society (KCS) Meeting** · Oct 2024 · Poster PHYS.P-108 · [A Predictive Framework for Protein-Ligand Binding Pose RMSD Estimation](https://d11dbvc62xodqh.cloudfront.net/kcs/conf/pastConf/134/Proceedings.pdf#page=626)."
+      - "**129th KCS Meeting** · Apr 2022 · PHYS.P-105 · [Binding affinity prediction using graph convolution network](https://d11dbvc62xodqh.cloudfront.net/kcs/conf/pastConf/129/Scientific_Program.pdf#page=109)."
     teaching_and_mentoring:
-      - "**Teaching Assistant** · Seoul National University, Spring 2025 · *Data Sciences in Pharmacy* and *AI and Bioengineering*."
+      - "**Teaching Assistant** · Seoul National University, Spring 2025 · *Data Sciences in Pharmacy* · *AI and Bioengineering*."
       - "**Graduate Research Mentor** · Undergraduate Research Program, Seoul National University, 2024."
     selected_software:
-      - "**[BA-Pred](https://github.com/eightmm/BA-Pred) and [RMSD-Pred](https://github.com/eightmm/RMSD-Pred)** estimate binding affinity and the accuracy of a predicted ligand pose."
+      - "**[BA-Pred](https://github.com/eightmm/BA-Pred) and [RMSD-Pred](https://github.com/eightmm/RMSD-Pred)** estimate binding affinity and pose quality. On [LIT-PCBA](https://doi.org/10.1021/acs.jcim.5c02591), rescoring AutoDock-GPU poses raised the enrichment factor at 1% from 2.18 to 3.19."
       - "**[EFF-Dock](https://github.com/eightmm/EFF-Dock)** uses SE(3) flow matching for fragment-based protein–ligand docking."
       - "**[FerrumDock](https://github.com/eightmm/FerrumDock)** implements docking in Rust for CPUs and NVIDIA GPUs."
       - "**[OMS](https://github.com/eightmm/oh-my-setting)** coordinates coding agents across local and hosted models."
     technical_skills:
-      - "Python, PyTorch, Rust, CUDA, Linux and Slurm · Graph neural networks, generative modeling and molecular docking."
+      - "**Scientific computing** · Python, PyTorch, Rust, CUDA, Bash, Git, Linux and Slurm cluster administration."
+      - "**Molecular modeling** · Graph neural networks, equivariant models, RDKit, AutoDock-GPU and AutoDock Vina."
 design:
   theme: classic
   page:
     size: a4
-    top_margin: 1.4cm
-    bottom_margin: 1.4cm
+    top_margin: 1.3cm
+    bottom_margin: 1.25cm
     left_margin: 1.6cm
     right_margin: 1.6cm
     show_top_note: false
     show_footer: false
   typography:
     alignment: left
-    line_spacing: 0.50em
+    line_spacing: 0.48em
     font_size:
       body: 10pt
       name: 27pt
@@ -112,14 +113,14 @@ design:
   links:
     show_external_link_icon: false
   section_titles:
-    space_above: 0.34cm
+    space_above: 0.32cm
     space_below: 0.20cm
   entries:
     side_space: 0cm
     date_and_location_width: 3.2cm
   sections:
-    space_between_regular_entries: 0.64em
-    space_between_text_based_entries: 0.38em
+    space_between_regular_entries: 0.56em
+    space_between_text_based_entries: 0.34em
   templates:
     education_entry:
       degree_column: null
