@@ -23,7 +23,7 @@ I study how small molecules bind to proteins. I use geometric deep learning to p
 
 My model for predicting which compounds inhibit CYP3A4 received the **Minister’s Award** from Korea’s Ministry of Science and ICT. The [competition](https://dacon.io/competitions/official/236518/overview/description) drew 1,268 participants.
 
-I also received a **Group Project Award** at the 21st KIAS Protein Folding Winter School and a **Teaching and Research Support Scholarship** at Seoul National University in 2024.
+My team won **first place** in the group project at the **21st KIAS Protein Folding Winter School** in 2024. That year, I also received a **Teaching and Research Support Scholarship** at Seoul National University.
 
 ## Teaching and research computing
 
