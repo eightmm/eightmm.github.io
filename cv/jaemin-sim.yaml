@@ -38,7 +38,7 @@ cv:
         summary: "Top prize in the [Boost up AI 2025 Drug Discovery Competition](https://dacon.io/competitions/official/236518/overview/description) (1,268 participants). I used a large language model to help predict which compounds inhibit CYP3A4."
       - name: "[CASP16 · Second place in ligand binding affinity prediction](https://doi.org/10.1021/acs.jcim.5c02591)"
         date: 2024-12
-        summary: "[BA-Pred](https://github.com/eightmm/BA-Pred) predicted binding affinities for blinded protein–ligand targets."
+        summary: "Our LCDD team used [BA-Pred](https://github.com/eightmm/BA-Pred) to estimate affinities for blinded protein–ligand targets."
     journal_articles:
       - title: "BA-Pred and RMSD-Pred: Integrated Graph Neural Network Models for Accurate Protein–Ligand Binding Affinity and Binding Pose Prediction"
         authors: [Jaemin Sim, Juyong Lee]
@@ -63,6 +63,7 @@ cv:
         date: 2026-08
     selected_conference_contributions:
       - "**CASP17** · Rome, Dec 2026 · [CASP17-Agent](https://predictioncenter.org/casp17/abstracts_browser.cgi?action=stream_pdf&id=102) (sole author) and [Mosaic-PL](https://predictioncenter.org/casp17/abstracts_browser.cgi?action=stream_pdf&id=104) (first author). Two abstracts on ligand pose prediction using co-folding, structural templates and docking."
+      - "**CASP16** · Dec 2024 · [Ligand binding pose prediction via the combination of geometric deep-learning and physics-based scoring models](https://predictioncenter.org/casp16/doc/CASP16_Abstracts.pdf#page=140) (LCDD-team, equal contribution)."
       - "**134th Korean Chemical Society Meeting** · Oct 2024 · Poster PHYS.P-108 · [A Predictive Framework for Protein-Ligand Binding Pose RMSD Estimation](https://d11dbvc62xodqh.cloudfront.net/kcs/conf/pastConf/134/Proceedings.pdf#page=626)."
       - "**129th Korean Chemical Society Meeting** · Apr 2022 · Poster PHYS.P-105 · [Binding affinity prediction using graph convolution network](https://d11dbvc62xodqh.cloudfront.net/kcs/conf/pastConf/129/Scientific_Program.pdf#page=109)."
     teaching_and_mentoring:
@@ -111,7 +112,7 @@ design:
   links:
     show_external_link_icon: false
   section_titles:
-    space_above: 0.38cm
+    space_above: 0.34cm
     space_below: 0.20cm
   entries:
     side_space: 0cm
