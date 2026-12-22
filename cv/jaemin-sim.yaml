@@ -21,24 +21,29 @@ cv:
     research_interests:
       - "I use geometric deep learning to predict where and how tightly a small molecule binds to a protein. I build docking software to evaluate candidate poses and screen large compound libraries."
     education:
-      - institution: Seoul National University
-        area: Molecular Medicine and Biopharmaceutical Sciences
-        degree: PhD
+      - name: "Seoul National University · PhD Candidate"
         start_date: 2023-09
         end_date: present
-        summary: Graduate School of Convergence Science and Technology · Advised by Prof. Juyong Lee
-      - institution: Kangwon National University
-        area: Chemistry
-        degree: MS
+        summary: "Molecular Medicine and Biopharmaceutical Sciences · Graduate School of Convergence Science and Technology · Advisor: Prof. Juyong Lee"
+      - name: "Kangwon National University · MS in Chemistry"
         date: "2021 – Feb 2023"
         summary: "[MS thesis](https://dl.nanet.go.kr/detail/KDMT12023000034059) · Predicting binding affinity with graph neural networks and 3D structural data"
-    awards_and_competitions:
+      - name: "Bachelor’s degree in Chemistry"
+        date: 2021-02
+    honors_and_competitions:
       - name: "[Minister’s Award, Ministry of Science and ICT, Republic of Korea](https://www.bioin.or.kr/board/division/331851)"
         date: "19 Dec 2025"
         summary: "Top prize in the [Boost up AI 2025 Drug Discovery Competition](https://dacon.io/competitions/official/236518/overview/description) (1,268 participants). I used a large language model to help predict which compounds inhibit CYP3A4."
       - name: "[CASP16 · Second place in ligand binding affinity prediction](https://doi.org/10.1021/acs.jcim.5c02591)"
         date: 2024-12
         summary: "Our LCDD team used [BA-Pred](https://github.com/eightmm/BA-Pred) to estimate affinities for blinded protein–ligand targets."
+      - name: "Teaching and Research Support Scholarship · Seoul National University"
+        date: 2024-03
+      - name: "Group Project Award · 21st KIAS Protein Folding Winter School"
+        date: "Winter 2024"
+      - name: "First AI Drug Discovery Competition · Second-round oral evaluation"
+        date: 2023-10
+        summary: "Selected to present the team’s model and results to the judging panel."
     journal_articles:
       - title: "BA-Pred and RMSD-Pred: Integrated Graph Neural Network Models for Accurate Protein–Ligand Binding Affinity and Binding Pose Prediction"
         authors: [Jaemin Sim, Juyong Lee]
@@ -61,14 +66,37 @@ cv:
         doi: 10.64898/2026.08.14.744759
         journal: bioRxiv
         date: 2026-08
-    selected_conference_contributions:
+    invention_disclosures:
+      - "Lead inventor on three disclosures submitted to Seoul National University in 2025 and 2026."
+    conference_contributions:
       - "**CASP17** · Rome, Dec 2026 · [CASP17-Agent](https://predictioncenter.org/casp17/abstracts_browser.cgi?action=stream_pdf&id=102) (sole author) and [Mosaic-PL](https://predictioncenter.org/casp17/abstracts_browser.cgi?action=stream_pdf&id=104) (first author). Two abstracts on ligand pose prediction using co-folding, structural templates and docking."
+      - "**138th Korean Chemical Society (KCS) Meeting** · Oct 2026 · Poster PHYS.P-138 · From Scoring to Docking: Learning Protein–Ligand Interactions for Structure-Based Drug Discovery."
+      - "**137th KCS Meeting** · Apr 2026 · Poster · FlowFix: Geometric Flow Matching on Joint Protein-Ligand Graphs for Binding Pose Refinement."
       - "**CASP16** · Dec 2024 · [Ligand binding pose prediction via the combination of geometric deep-learning and physics-based scoring models](https://predictioncenter.org/casp16/doc/CASP16_Abstracts.pdf#page=140) (LCDD-team, equal contribution)."
-      - "**134th Korean Chemical Society (KCS) Meeting** · Oct 2024 · Poster PHYS.P-108 · [A Predictive Framework for Protein-Ligand Binding Pose RMSD Estimation](https://d11dbvc62xodqh.cloudfront.net/kcs/conf/pastConf/134/Proceedings.pdf#page=626)."
+      - "**134th KCS Meeting** · Oct 2024 · Poster PHYS.P-108 · [A Predictive Framework for Protein-Ligand Binding Pose RMSD Estimation](https://d11dbvc62xodqh.cloudfront.net/kcs/conf/pastConf/134/Proceedings.pdf#page=626)."
+      - "**ACS Spring 2024** · New Orleans, Mar 2024 · CINF poster 122 · Enhancing Binding Affinity Prediction for Protein-Ligand 3D Structures Using Graph Neural Networks."
       - "**129th KCS Meeting** · Apr 2022 · PHYS.P-105 · [Binding affinity prediction using graph convolution network](https://d11dbvc62xodqh.cloudfront.net/kcs/conf/pastConf/129/Scientific_Program.pdf#page=109)."
     teaching_and_mentoring:
-      - "**Teaching Assistant** · Seoul National University, Spring 2025 · *Data Sciences in Pharmacy* · *AI and Bioengineering*."
-      - "**Graduate Research Mentor** · Undergraduate Research Program, Seoul National University, 2024."
+      - name: "AI Summer School on Protein Interaction Prediction"
+        date: 2025-08
+        summary: "Prepared the cloud environment for binding-site prediction, wrote a Jupyter notebook for rescoring docked poses and supported the hands-on session."
+      - name: "Teaching Assistant · Seoul National University"
+        date: "Spring 2025"
+        summary: "*Data Sciences in Pharmacy* and *AI and Bioengineering*."
+      - name: "Graduate Research Mentor · Seoul National University"
+        date: "Academic year 2024"
+        summary: "Mentored undergraduates in research projects and a student-directed summer course."
+      - name: "Teaching Assistant · Seoul National University"
+        date: "Spring 2024"
+        summary: "Applied Pharmaceutical Statistics. Graded R assignments, reviewed exam questions and answered student inquiries."
+      - name: "Teaching Assistant · LAIDD Mentoring Project"
+        date: "Jul – Oct 2023"
+        summary: "Mentored a team on graph neural networks for virtual screening. Tested AutoDock, Vina and PyTorch, reviewed docking score models and guided poster preparation."
+      - name: "Laboratory Teaching Assistant · General Chemistry I and II"
+        date: "Spring & Fall 2021"
+        summary: "Supported laboratory classes and grading across the spring and fall semesters."
+    research_infrastructure:
+      - "**GPU computing at Seoul National University** · I manage Slurm clusters, allocate computing resources and maintain scientific software. I also support the College of Pharmacy GPU Portal and structure prediction workflows."
     selected_software:
       - "**[BA-Pred](https://github.com/eightmm/BA-Pred) and [RMSD-Pred](https://github.com/eightmm/RMSD-Pred)** estimate binding affinity and pose quality. On [LIT-PCBA](https://doi.org/10.1021/acs.jcim.5c02591), rescoring AutoDock-GPU poses raised the enrichment factor at 1% from 2.18 to 3.19."
       - "**[EFF-Dock](https://github.com/eightmm/EFF-Dock)** uses SE(3) flow matching for fragment-based protein–ligand docking."
@@ -81,17 +109,17 @@ design:
   theme: classic
   page:
     size: a4
-    top_margin: 1.3cm
-    bottom_margin: 1.25cm
+    top_margin: 1.7cm
+    bottom_margin: 1.7cm
     left_margin: 1.6cm
     right_margin: 1.6cm
     show_top_note: false
-    show_footer: false
+    show_footer: true
   typography:
     alignment: left
-    line_spacing: 0.48em
+    line_spacing: 0.56em
     font_size:
-      body: 10pt
+      body: 10.5pt
       name: 27pt
       headline: 11pt
       connections: 10pt
@@ -113,18 +141,17 @@ design:
   links:
     show_external_link_icon: false
   section_titles:
-    space_above: 0.32cm
-    space_below: 0.20cm
+    space_above: 0.50cm
+    space_below: 0.24cm
   entries:
     side_space: 0cm
     date_and_location_width: 3.2cm
   sections:
-    space_between_regular_entries: 0.56em
-    space_between_text_based_entries: 0.34em
+    space_between_regular_entries: 0.76em
+    space_between_text_based_entries: 0.60em
+    allow_page_break: false
   templates:
-    education_entry:
-      degree_column: null
-      main_column: "**INSTITUTION** · DEGREE in AREA\nSUMMARY"
+    footer: "J. Sim · Academic CV · PAGE_NUMBER / TOTAL_PAGES"
     publication_entry:
       main_column: "**TITLE**\nAUTHORS\n*JOURNAL* · URL"
 settings:

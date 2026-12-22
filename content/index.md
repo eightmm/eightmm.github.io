@@ -7,9 +7,9 @@ description: Jaemin Sim is a PhD candidate at Seoul National University working 
 
 Molecular Medicine and Biopharmaceutical Sciences · Advised by Prof. Juyong Lee
 
-[[cv|Academic CV]] · [CV (PDF)](https://eightmm.github.io/cv.pdf) · [Email](mailto:sjm0775@snu.ac.kr) · [Google Scholar](https://scholar.google.com/citations?user=3Wrf_IwAAAAJ) · [ORCID](https://orcid.org/0009-0003-3905-1710) · [GitHub](https://github.com/eightmm) · [LinkedIn](https://www.linkedin.com/in/%EC%9E%AC%EB%AF%BC-%EC%8B%AC-4abb0b248)
+[[cv|Academic CV]] · [CV (PDF, 2 pages)](https://eightmm.github.io/cv.pdf) · [Email](mailto:sjm0775@snu.ac.kr) · [Google Scholar](https://scholar.google.com/citations?user=3Wrf_IwAAAAJ) · [ORCID](https://orcid.org/0009-0003-3905-1710) · [GitHub](https://github.com/eightmm) · [LinkedIn](https://www.linkedin.com/in/%EC%9E%AC%EB%AF%BC-%EC%8B%AC-4abb0b248)
 
-I study how small molecules bind to proteins. I use geometric deep learning to predict the binding pose and affinity of a ligand, and I build docking software to screen candidate molecules.
+I study how small molecules bind to proteins. I use geometric deep learning to predict the binding pose and affinity of a ligand, and I build docking software to screen candidate molecules. I earned my MS in Chemistry at Kangwon National University, where I studied how graph neural networks can predict binding affinity from 3D structures.
 
 ## Research highlights
 
@@ -17,13 +17,21 @@ I study how small molecules bind to proteins. I use geometric deep learning to p
 - **[EFF-Dock](https://github.com/eightmm/EFF-Dock)** uses SE(3) flow matching to place ligand fragments. **[FerrumDock](https://github.com/eightmm/FerrumDock)** explores how to run molecular docking efficiently on CPUs and NVIDIA GPUs using Rust.
 - **[Mosaic-PL](https://predictioncenter.org/casp17/abstracts_browser.cgi?action=stream_pdf&id=104)** and **[CASP17-Agent](https://predictioncenter.org/casp17/abstracts_browser.cgi?action=stream_pdf&id=102)** combine co-folding, structural templates and docking to predict ligand poses.
 
-## Award
+## Honors and competitions
 
 **[과학기술정보통신부 장관상](https://www.bioin.or.kr/board/division/331851)** · Boost up AI 2025 신약 개발 경진대회 최우수상 · 2025년 12월 19일
 
 My model for predicting which compounds inhibit CYP3A4 received the **Minister’s Award** from Korea’s Ministry of Science and ICT. The [competition](https://dacon.io/competitions/official/236518/overview/description) drew 1,268 participants.
 
-[[cv|Publications and academic CV]] · [[research/index|Research]] · [[projects/index|Projects]]
+I also received a **Group Project Award** at the 21st KIAS Protein Folding Winter School and a **Teaching and Research Support Scholarship** at Seoul National University in 2024.
+
+## Teaching and research computing
+
+In the **LAIDD Mentoring Project** (2023), I helped a team use graph neural networks for virtual screening and prepare a research poster. For the **AI Summer School on Protein Interaction Prediction** (2025), I set up the cloud environment and wrote a Jupyter notebook for rescoring docked poses.
+
+At Seoul National University, I have mentored undergraduate researchers and assisted with courses in pharmaceutical statistics, data science and bioengineering. I also manage Slurm clusters and support the College of Pharmacy GPU Portal.
+
+[[cv|Full CV, publications and conference posters]] · [[research/index|Research]] · [[projects/index|Projects]]
 
 ## Research Notes
 
