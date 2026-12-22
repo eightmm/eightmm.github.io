@@ -41,8 +41,22 @@ jobs:
       - name: Sanitize research note self-aliases
         run: node scripts/self-alias-guard.mjs --write
 
+      - name: Setup Python for RenderCV
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install RenderCV
+        run: python -m pip install -r cv/requirements.txt
+
+      - name: Render academic CV
+        run: python scripts/render-cv.py render
+
       - name: Build Quartz
         run: npx quartz build
+
+      - name: Publish and validate CV
+        run: python scripts/render-cv.py publish
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
