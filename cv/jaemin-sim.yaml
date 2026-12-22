@@ -1,57 +1,129 @@
-# Public academic CV. Keep this file limited to verified, publishable facts.
-# Schema: https://docs.rendercv.com/user_guide/yaml_input_structure/cv/
+# Public facts only. See README.md for the source records.
 cv:
   name: Jaemin Sim
-  headline: Ph.D. Candidate | Structure-Based Drug Discovery AI
+  headline: PhD Candidate · AI for Structure-Based Drug Discovery · Seoul National University
+  email: sjm0775@snu.ac.kr
   website: https://eightmm.github.io
-  social_networks:
-    - network: GitHub
-      username: eightmm
+  custom_connections:
+    - fontawesome_icon: fa-brands fa-google-scholar
+      placeholder: Google Scholar
+      url: https://scholar.google.com/citations?user=3Wrf_IwAAAAJ
+    - fontawesome_icon: fa-brands fa-orcid
+      placeholder: ORCID
+      url: https://orcid.org/0009-0003-3905-1710
+    - fontawesome_icon: fa-brands fa-github
+      placeholder: GitHub
+      url: https://github.com/eightmm
+    - fontawesome_icon: fa-brands fa-linkedin
+      placeholder: LinkedIn
+      url: https://www.linkedin.com/in/%EC%9E%AC%EB%AF%BC-%EC%8B%AC-4abb0b248
   sections:
     research_interests:
-      - "Geometric deep learning for protein–ligand interactions; molecular docking and pose assessment; binding affinity prediction; biomolecular representation learning; reproducible scientific computing."
+      - "I use geometric deep learning to predict where and how tightly a small molecule binds to a protein. I build docking software to evaluate candidate poses and screen large compound libraries."
     education:
       - institution: Seoul National University
         area: Molecular Medicine and Biopharmaceutical Sciences
-        degree: PhD (in progress)
-        highlights:
-          - "Graduate School of Convergence Science and Technology"
+        degree: PhD
+        start_date: 2023-09
+        end_date: present
+        summary: Graduate School of Convergence Science and Technology · Advised by Prof. Juyong Lee
       - institution: Kangwon National University
         area: Chemistry
         degree: MS
-        date: 2023-02
-        highlights:
-          - "Thesis: Protein-ligand binding affinity prediction using graph-neural networks and 3D-structure information ([National Assembly Library](https://dl.nanet.go.kr/detail/KDMT12023000034059))."
-    selected_publications:
+        date: "2021 – Feb 2023"
+        summary: "[MS thesis](https://dl.nanet.go.kr/detail/KDMT12023000034059) · Predicting binding affinity with graph neural networks and 3D structural data"
+    awards_and_competitions:
+      - name: "[Minister’s Award, Ministry of Science and ICT, Republic of Korea](https://www.bioin.or.kr/board/division/331851)"
+        date: "19 Dec 2025"
+        summary: "Top prize in the [Boost up AI 2025 Drug Discovery Competition](https://dacon.io/competitions/official/236518/overview/description) (1,268 participants). I used a large language model to help predict which compounds inhibit CYP3A4."
+      - name: "[CASP16 · Second place in ligand binding affinity prediction](https://doi.org/10.1021/acs.jcim.5c02591)"
+        date: 2024-12
+        summary: "[BA-Pred](https://github.com/eightmm/BA-Pred) predicted binding affinities for blinded protein–ligand targets."
+    journal_articles:
       - title: "BA-Pred and RMSD-Pred: Integrated Graph Neural Network Models for Accurate Protein–Ligand Binding Affinity and Binding Pose Prediction"
-        authors:
-          - Jaemin Sim
-          - Juyong Lee
+        authors: [Jaemin Sim, Juyong Lee]
         doi: 10.1021/acs.jcim.5c02591
-        journal: "Journal of Chemical Information and Modeling, 66(7), 3480–3495"
+        journal: "Journal of Chemical Information and Modeling 66(7), 3480–3495"
         date: 2026-04
-    competitions:
-      - name: "CASP16 — Ligand binding affinity prediction"
-        date: "2024"
-        highlights:
-          - "Second place in the ligand affinity challenge, as documented in the [BA-Pred repository](https://github.com/eightmm/BA-Pred) and the associated [publication](https://doi.org/10.1021/acs.jcim.5c02591)."
+      - title: "Recent advances in AI-driven protein-ligand interaction predictions"
+        authors: [Jaemin Sim, Dongwoo Kim, Bomin Kim, Jieun Choi, Juyong Lee]
+        doi: 10.1016/j.sbi.2025.103020
+        journal: "Current Opinion in Structural Biology 92, 103020"
+        date: 2025-06
+      - title: "Accurate prediction of protein-ligand interactions by combining physical energy functions and graph-neural networks"
+        authors: [Yiyu Hong, Junsu Ha, Jaemin Sim, Chae Jo Lim, Kwang-Seok Oh, Ramakrishnan Chandrasekaran, Bomin Kim, Jieun Choi, Junsu Ko, Woong-Hee Shin, Juyong Lee]
+        doi: 10.1186/s13321-024-00912-2
+        journal: "Journal of Cheminformatics 16, 121"
+        date: 2024-11
+    preprints:
+      - title: "LEN-Seek: Fast and scalable ligand binding-site similarity search in the latent space of an SE(3)-invariant graph VAE"
+        authors: [Kyunghwan Yeo, Dongwoo Kim, Jaemin Sim, Juyong Lee]
+        doi: 10.64898/2026.08.14.744759
+        journal: bioRxiv
+        date: 2026-08
+    selected_conference_contributions:
+      - "**CASP17** · Rome, Dec 2026 · [CASP17-Agent](https://predictioncenter.org/casp17/abstracts_browser.cgi?action=stream_pdf&id=102) (sole author) and [Mosaic-PL](https://predictioncenter.org/casp17/abstracts_browser.cgi?action=stream_pdf&id=104) (first author). Two abstracts on ligand pose prediction using co-folding, structural templates and docking."
+      - "**134th Korean Chemical Society Meeting** · Oct 2024 · Poster PHYS.P-108 · [A Predictive Framework for Protein-Ligand Binding Pose RMSD Estimation](https://d11dbvc62xodqh.cloudfront.net/kcs/conf/pastConf/134/Proceedings.pdf#page=626)."
+      - "**129th Korean Chemical Society Meeting** · Apr 2022 · Poster PHYS.P-105 · [Binding affinity prediction using graph convolution network](https://d11dbvc62xodqh.cloudfront.net/kcs/conf/pastConf/129/Scientific_Program.pdf#page=109)."
+    teaching_and_mentoring:
+      - "**Teaching Assistant** · Seoul National University, Spring 2025 · *Data Sciences in Pharmacy* and *AI and Bioengineering*."
+      - "**Graduate Research Mentor** · Undergraduate Research Program, Seoul National University, 2024."
     selected_software:
-      - name: "[BA-Pred](https://github.com/eightmm/BA-Pred) and [RMSD-Pred](https://github.com/eightmm/RMSD-Pred)"
-        highlights:
-          - "Complementary graph neural network models for binding affinity and binding pose quality."
-      - name: "[EFF-Dock](https://github.com/eightmm/EFF-Dock)"
-        highlights:
-          - "Fragment-based protein–ligand docking with SE(3) flow matching and confidence ranking."
-      - name: "[FerrumDock](https://github.com/eightmm/FerrumDock)"
-        highlights:
-          - "Experimental empirical molecular docking in Rust for CPUs and NVIDIA GPUs."
-      - name: "[OMS](https://github.com/eightmm/oh-my-setting)"
-        highlights:
-          - "Multi-agent software engineering workflows across coding-agent CLIs."
+      - "**[BA-Pred](https://github.com/eightmm/BA-Pred) and [RMSD-Pred](https://github.com/eightmm/RMSD-Pred)** estimate binding affinity and the accuracy of a predicted ligand pose."
+      - "**[EFF-Dock](https://github.com/eightmm/EFF-Dock)** uses SE(3) flow matching for fragment-based protein–ligand docking."
+      - "**[FerrumDock](https://github.com/eightmm/FerrumDock)** implements docking in Rust for CPUs and NVIDIA GPUs."
+      - "**[OMS](https://github.com/eightmm/oh-my-setting)** coordinates coding agents across local and hosted models."
     technical_skills:
-      - label: Machine learning
-        details: Geometric deep learning, graph neural networks, molecular modeling, generative modeling
-      - label: Research engineering
-        details: Python, PyTorch, Rust, CUDA, Linux, Slurm, reproducible scientific workflows
+      - "Python, PyTorch, Rust, CUDA, Linux and Slurm · Graph neural networks, generative modeling and molecular docking."
 design:
   theme: classic
+  page:
+    size: a4
+    top_margin: 1.4cm
+    bottom_margin: 1.4cm
+    left_margin: 1.6cm
+    right_margin: 1.6cm
+    show_top_note: false
+    show_footer: false
+  typography:
+    alignment: left
+    line_spacing: 0.50em
+    font_size:
+      body: 10pt
+      name: 27pt
+      headline: 11pt
+      connections: 10pt
+      section_titles: 12pt
+  colors:
+    name: "#123454"
+    section_titles: "#123454"
+    headline: "#234763"
+    links: "#00675E"
+    connections: "#00675E"
+  header:
+    space_below_name: 0.2cm
+    space_below_headline: 0.17cm
+    space_below_connections: 0.33cm
+    connections:
+      show_icons: false
+      separator: "·"
+      space_between_connections: 0.25cm
+  links:
+    show_external_link_icon: false
+  section_titles:
+    space_above: 0.38cm
+    space_below: 0.20cm
+  entries:
+    side_space: 0cm
+    date_and_location_width: 3.2cm
+  sections:
+    space_between_regular_entries: 0.64em
+    space_between_text_based_entries: 0.38em
+  templates:
+    education_entry:
+      degree_column: null
+      main_column: "**INSTITUTION** · DEGREE in AREA\nSUMMARY"
+    publication_entry:
+      main_column: "**TITLE**\nAUTHORS\n*JOURNAL* · URL"
+settings:
+  bold_keywords: [Jaemin Sim]
