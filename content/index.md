@@ -9,7 +9,7 @@ Molecular Medicine and Biopharmaceutical Sciences · Advised by Prof. Juyong Lee
 
 [[cv|Academic CV]] · [CV (PDF, 2 pages)](https://eightmm.github.io/cv.pdf) · [Email](mailto:sjm0775@snu.ac.kr) · [Google Scholar](https://scholar.google.com/citations?user=3Wrf_IwAAAAJ) · [ORCID](https://orcid.org/0009-0003-3905-1710) · [GitHub](https://github.com/eightmm) · [LinkedIn](https://www.linkedin.com/in/%EC%9E%AC%EB%AF%BC-%EC%8B%AC-4abb0b248)
 
-I study how small molecules bind to proteins. I use geometric deep learning to predict the binding pose and affinity of a ligand, and I build docking software to screen candidate molecules. I earned my MS in Chemistry at Kangwon National University, where I studied how graph neural networks can predict binding affinity from 3D structures.
+I study how small molecules bind to proteins. I use geometric deep learning to predict the binding pose and affinity of a ligand, and I build docking software to screen candidate molecules. I earned my BS (2021) and MS (2023) in Chemistry at Kangwon National University. My master’s research focused on predicting binding affinity from 3D structures using graph neural networks.
 
 ## Research highlights
 
