@@ -1,10 +1,26 @@
 ---
-title: Jaemin's Research Notes
+title: Jaemin Sim
+description: Researcher in geometric deep learning and structure-based drug discovery at Seoul National University.
 ---
 
-# Jaemin's Research Notes
+**Ph.D. candidate · Seoul National University**
 
-[GitHub](https://github.com/eightmm) · [eightmm.github.io](https://eightmm.github.io)
+Structure-based drug discovery · Geometric deep learning · Biomolecular modeling
+
+[GitHub](https://github.com/eightmm) · [[cv|Academic CV]] · [Download CV (PDF)](https://eightmm.github.io/cv.pdf) · [[research/index|Research]] · [[projects/index|Projects]]
+
+I develop machine learning methods for protein–ligand interactions, including binding affinity prediction, docking, pose assessment, and geometric representation learning. My research connects molecular modeling with practical, reproducible scientific software.
+
+## Selected research
+
+- **[BA-Pred & RMSD-Pred](https://doi.org/10.1021/acs.jcim.5c02591)** — complementary graph neural networks for binding affinity estimation and binding pose assessment (JCIM, 2026).
+- **[EFF-Dock](https://github.com/eightmm/EFF-Dock)** — fragment-based protein–ligand docking with SE(3) flow matching.
+- **[FerrumDock](https://github.com/eightmm/FerrumDock)** — experimental Rust-based empirical docking on CPUs and NVIDIA GPUs.
+- **[OMS](https://github.com/eightmm/oh-my-setting)** — multi-agent research and software engineering workflows.
+
+See the [[cv|academic CV]] for education, selected publications, competition results, and software.
+
+## Research Notes
 
 AI, computational biology, research infrastructure를 정리하는 개인 연구 블로그입니다. 글, 개념 노트, 논문 메모, 프로젝트 기록을 서로 연결해 장기적으로 다시 찾을 수 있게 만듭니다.
 

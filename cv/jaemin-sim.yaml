@@ -1,0 +1,57 @@
+# Public academic CV. Keep this file limited to verified, publishable facts.
+# Schema: https://docs.rendercv.com/user_guide/yaml_input_structure/cv/
+cv:
+  name: Jaemin Sim
+  headline: Ph.D. Candidate | Structure-Based Drug Discovery AI
+  website: https://eightmm.github.io
+  social_networks:
+    - network: GitHub
+      username: eightmm
+  sections:
+    research_interests:
+      - "Geometric deep learning for protein–ligand interactions; molecular docking and pose assessment; binding affinity prediction; biomolecular representation learning; reproducible scientific computing."
+    education:
+      - institution: Seoul National University
+        area: Molecular Medicine and Biopharmaceutical Sciences
+        degree: PhD (in progress)
+        highlights:
+          - "Graduate School of Convergence Science and Technology"
+      - institution: Kangwon National University
+        area: Chemistry
+        degree: MS
+        date: 2023-02
+        highlights:
+          - "Thesis: Protein-ligand binding affinity prediction using graph-neural networks and 3D-structure information ([National Assembly Library](https://dl.nanet.go.kr/detail/KDMT12023000034059))."
+    selected_publications:
+      - title: "BA-Pred and RMSD-Pred: Integrated Graph Neural Network Models for Accurate Protein–Ligand Binding Affinity and Binding Pose Prediction"
+        authors:
+          - Jaemin Sim
+          - Juyong Lee
+        doi: 10.1021/acs.jcim.5c02591
+        journal: "Journal of Chemical Information and Modeling, 66(7), 3480–3495"
+        date: 2026-04
+    competitions:
+      - name: "CASP16 — Ligand binding affinity prediction"
+        date: "2024"
+        highlights:
+          - "Second place in the ligand affinity challenge, as documented in the [BA-Pred repository](https://github.com/eightmm/BA-Pred) and the associated [publication](https://doi.org/10.1021/acs.jcim.5c02591)."
+    selected_software:
+      - name: "[BA-Pred](https://github.com/eightmm/BA-Pred) and [RMSD-Pred](https://github.com/eightmm/RMSD-Pred)"
+        highlights:
+          - "Complementary graph neural network models for binding affinity and binding pose quality."
+      - name: "[EFF-Dock](https://github.com/eightmm/EFF-Dock)"
+        highlights:
+          - "Fragment-based protein–ligand docking with SE(3) flow matching and confidence ranking."
+      - name: "[FerrumDock](https://github.com/eightmm/FerrumDock)"
+        highlights:
+          - "Experimental empirical molecular docking in Rust for CPUs and NVIDIA GPUs."
+      - name: "[OMS](https://github.com/eightmm/oh-my-setting)"
+        highlights:
+          - "Multi-agent software engineering workflows across coding-agent CLIs."
+    technical_skills:
+      - label: Machine learning
+        details: Geometric deep learning, graph neural networks, molecular modeling, generative modeling
+      - label: Research engineering
+        details: Python, PyTorch, Rust, CUDA, Linux, Slurm, reproducible scientific workflows
+design:
+  theme: classic
