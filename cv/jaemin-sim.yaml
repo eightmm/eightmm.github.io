@@ -98,7 +98,7 @@ cv:
     research_infrastructure:
       - "**GPU computing at Seoul National University** · I manage Slurm clusters, allocate computing resources and maintain scientific software. I also support the College of Pharmacy GPU Portal and structure prediction workflows."
     selected_software:
-      - "**[BA-Pred](https://github.com/eightmm/BA-Pred) and [RMSD-Pred](https://github.com/eightmm/RMSD-Pred)** estimate binding affinity and pose quality. On [LIT-PCBA](https://doi.org/10.1021/acs.jcim.5c02591), rescoring AutoDock-GPU poses raised the enrichment factor at 1% from 2.18 to 3.19."
+      - "**[BA-Pred](https://github.com/eightmm/BA-Pred) and [RMSD-Pred](https://github.com/eightmm/RMSD-Pred)** estimate binding affinity and pose quality."
       - "**[EFF-Dock](https://github.com/eightmm/EFF-Dock)** uses SE(3) flow matching for fragment-based protein–ligand docking."
       - "**[FerrumDock](https://github.com/eightmm/FerrumDock)** implements docking in Rust for CPUs and NVIDIA GPUs."
       - "**[OMS](https://github.com/eightmm/oh-my-setting)** coordinates coding agents across local and hosted models."
